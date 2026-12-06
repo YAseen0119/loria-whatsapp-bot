@@ -1,0 +1,6 @@
+.env
+node_modules/
+sessions.json
+orders.json
+sent_messages.json
+server.log

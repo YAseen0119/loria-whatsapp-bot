@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: loria-whatsapp-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: WHATSAPP_TOKEN
+        sync: false
+      - key: PHONE_NUMBER_ID
+        sync: false
+      - key: VERIFY_TOKEN
+        sync: false
+      - key: OWNER_PHONE_NUMBER
+        value: "249119979201"
+      - key: BUSINESS_NAME
+        value: LORIA
+      - key: WORKING_HOURS
+        value: "يومياً من 9 صباحاً حتى 9 مساءً، والجمعة من 3 عصراً حتى 9 مساءً"
+      - key: STORE_LOCATION
+        value: "الجريف غرب — بعد لفة كارثة وقبل محطة سبعة، مربع 78"
+      - key: DELIVERY_INFO
+        value: "التوصيل حالياً داخل الجريف فقط"
+      - key: PAYMENT_METHODS
+        value: "كاش أو تحويل بنكي عند الاستلام"
